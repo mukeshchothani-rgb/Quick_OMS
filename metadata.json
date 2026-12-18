@@ -1,0 +1,6 @@
+{
+  "name": "Quick_OMS",
+  "description": "Quick_OMS multi-marketplace e-commerce Order Management System for sellers (Meesho, Flipkart, Amazon, Myntra, Ajio) with order lifecycle tracking, barcode dispatch & return scanning, picklist & label generation, wrong return claims, payments, alerts, reports, and seller support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
